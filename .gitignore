@@ -1,0 +1,23 @@
+# Docker
+.env
+.env.*
+!.env.example
+
+# Kafka data
+data/
+logs/
+kafka-data/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
